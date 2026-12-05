@@ -16,7 +16,7 @@
 # calls an Upstream command that is not read-only, names a home path
 # outside the Namespaced_Paths and session configs, or runs a tool that
 # writes per-user state elsewhere.
-# Call_Inventory: ac2690cd7be4f47e4a255f5e2e78d904d436b068.tsv
+# Call_Inventory: 1b37ae97a9c2f52ed8ad156182f6b6505175d10e.tsv
 1778623107	n/a	calls omarchy-pkg-add
 1780057136	n/a	home paths outside the Namespaced_Paths and session configs
 1780294774	ok	no blocking finding
@@ -33,7 +33,7 @@
 1782002156	n/a	Call_Inventory: privileged
 1782049344	n/a	Call_Inventory: user-unit, home-write
 1784401744	n/a	Call_Inventory: home-write
-1784476564	n/a	Call_Inventory: arch-tool, arch-path, privileged
+1784476564	n/a	Call_Inventory: arch-path, privileged
 1784479832	n/a	Call_Inventory: home-write
 1784508556	n/a	Call_Inventory: home-write
 1784510887	n/a	Call_Inventory: home-write
@@ -104,6 +104,7 @@
 1787215824	n/a	calls omarchy-mise-install; runs mise
 1787342993	n/a	calls omarchy-mise-install; runs mise
 1787399318	n/a	Call_Inventory: arch-tool, privileged
+1787481314	n/a	calls omarchy-theme-install, omarchy-theme-set
 1787481315	n/a	calls omarchy-theme-refresh, omarchy-theme-set
 1787494718	n/a	Call_Inventory: privileged
 1787515927	n/a	uses install/helpers/browser-policy.sh; calls omarchy-theme-set-browser
@@ -111,8 +112,8 @@
 1787580187	n/a	Call_Inventory: home-write
 1787589206	n/a	Call_Inventory: arch-tool, arch-path, privileged
 1787618700	ok	no blocking finding
-1787666837	n/a	uses install/hardware/dell-xps13-sidecar-amps.sh
 1787679775	n/a	home paths outside the Namespaced_Paths and session configs
+1787689809	n/a	Call_Inventory: privileged
 1787691200	n/a	Call_Inventory: privileged
 1787760281	ok	no blocking finding
 1787815267	n/a	Call_Inventory: privileged
@@ -146,6 +147,7 @@
 1789310715	n/a	calls omarchy-mise-install; runs mise
 1789325478	n/a	Call_Inventory: arch-tool, arch-path, privileged
 1789444024	n/a	calls omarchy-pkg-add
+1789747667	n/a	calls omarchy-realtime-repair
 1789764927	n/a	Call_Inventory: user-unit, home-write
 1789928586	n/a	Call_Inventory: arch-tool, arch-path, privileged
 1790017600	n/a	calls omarchy-default-agent, omarchy-install-hermes-cli; runs mise
@@ -181,7 +183,6 @@
 1791134093	n/a	Call_Inventory: privileged
 1791147791	n/a	Call_Inventory: privileged
 1791152480	n/a	Call_Inventory: arch-tool, arch-path, privileged
-1791265613	n/a	uses install/hardware/dell-xps13-ptl-speaker-firmware.sh
 1791345484	n/a	Call_Inventory: home-write
 1791367434	n/a	calls omarchy-input-method, omarchy-pkg-add
 1791376887	n/a	Call_Inventory: home-write
@@ -194,7 +195,7 @@
 1791542175	n/a	calls omarchy-pkg-add
 1791554699	n/a	Call_Inventory: arch-tool, privileged
 1791581004	n/a	Call_Inventory: arch-tool, arch-path, privileged
-1791621765	n/a	Call_Inventory: arch-tool, arch-path, privileged
+1791621765	n/a	Call_Inventory: arch-path, privileged
 1791640449	n/a	calls omarchy-bar
 1791676907	n/a	Call_Inventory: home-write
 1791696584	n/a	calls omarchy-launch-webapp, omarchy-webapp-window-class; home paths outside the Namespaced_Paths and session configs
@@ -216,6 +217,7 @@
 1792041364	n/a	calls omarchy-pkg-add
 1792202836	n/a	calls omarchy-install-video-decode
 1792259038	n/a	calls omarchy-shell
+1792274968	n/a	Call_Inventory: arch-tool, privileged
 1792334754	n/a	calls omarchy-install-openclaw-cli; home paths outside the Namespaced_Paths and session configs
 1792343099	n/a	calls omarchy-mise-default-tools; runs mise
 1792343225	n/a	home paths outside the Namespaced_Paths and session configs; runs mise
@@ -226,12 +228,215 @@
 1792507034	n/a	Call_Inventory: privileged
 1792634594	n/a	Call_Inventory: privileged, user-unit
 1792648436	ok	no blocking finding
+1792902457	n/a	Call_Inventory: home-write
 1792965062	n/a	Call_Inventory: arch-path
 1793069744	n/a	runs migrations/1787494718.sh
+1793108054	n/a	calls omarchy-pkg-add
+1793179949	ok	no blocking finding
+1793301931	n/a	Call_Inventory: privileged
 1793315076	n/a	Call_Inventory: home-write
+1793364921	n/a	Call_Inventory: arch-tool, privileged
 1793452544	n/a	calls omarchy-pkg-add
-1793477875	n/a	calls omarchy-default-dictation, omarchy-dictation; home paths outside the Namespaced_Paths and session configs
-1793512402	n/a	calls omarchy-pkg-add
+1793461630	ok	no blocking finding
+1793464570	n/a	Call_Inventory: arch-tool, arch-path, privileged
+1793467369	n/a	calls omarchy-hyprland-monitor-config-upgrade
+1793477875	n/a	Call_Inventory: user-unit, home-write
 1793531426	n/a	Call_Inventory: privileged
+1793545066	n/a	Call_Inventory: arch-tool, privileged
+1793563475	n/a	calls omarchy-pkg-add
 1793565796	n/a	Call_Inventory: home-write
+1793620666	n/a	Call_Inventory: arch-tool, privileged
+1793650506	n/a	Call_Inventory: arch-tool, privileged
+1793663784	n/a	Call_Inventory: arch-tool, privileged
 1793667581	n/a	calls omarchy-default-dictation, omarchy-install-dictation-superwhisper; home paths outside the Namespaced_Paths and session configs
+1793685083	n/a	Call_Inventory: arch-tool, privileged
+1793809102	n/a	uses install/hardware/fix-ath12k-board-data.sh
+1793836476	n/a	Call_Inventory: user-unit
+1793854933	n/a	Call_Inventory: arch-tool, privileged
+1793989240	n/a	Call_Inventory: arch-tool, privileged
+1794017822	n/a	calls omarchy-pkg-add
+1794044481	n/a	Call_Inventory: user-unit
+1794060269	n/a	Call_Inventory: arch-path, privileged
+1794065688	n/a	Call_Inventory: privileged
+1794068501	n/a	calls omarchy-refresh-herdr-app; home paths outside the Namespaced_Paths and session configs
+1794088337	n/a	Call_Inventory: privileged
+1794165002	n/a	Call_Inventory: home-write
+1794210626	n/a	uses install/helpers/browser-policy.sh; calls omarchy-install-chromium-copy-url, omarchy-install-chromium-ytdlp
+1794228778	n/a	Call_Inventory: arch-tool, privileged
+1794330979	n/a	Call_Inventory: arch-tool, privileged, home-write
+1794341736	n/a	Call_Inventory: home-write
+1794344676	n/a	calls omarchy-agent-account-state; home paths outside the Namespaced_Paths and session configs
+1794351944	n/a	calls omarchy-pkg-add
+1794380120	n/a	Call_Inventory: arch-tool, privileged
+1794387387	n/a	calls omarchy-dictation
+1794390043	n/a	calls omarchy-cmd-editor-mimetypes
+1794391847	n/a	Call_Inventory: privileged
+1794393156	n/a	calls omarchy-pkg-add
+1794396478	n/a	calls omarchy-pkg-add
+1794397144	n/a	Call_Inventory: arch-tool, privileged, home-write
+1794401477	n/a	Call_Inventory: arch-tool, privileged
+1794416700	n/a	Call_Inventory: arch-tool, privileged
+1794417300	n/a	uses install/hardware/fix-ath12k-board-data.sh
+1794432305	n/a	calls omarchy-pkg-add
+1794472964	n/a	Call_Inventory: arch-tool, privileged
+1794481999	n/a	Call_Inventory: arch-tool, privileged
+1794484010	n/a	calls omarchy-theme-refresh
+1794495065	n/a	Call_Inventory: home-write
+1794503281	n/a	Call_Inventory: privileged
+1794518371	n/a	calls omarchy-pkg-add
+1794526429	n/a	Call_Inventory: arch-tool, privileged
+1794593943	n/a	Call_Inventory: arch-tool, privileged
+1794594909	n/a	Call_Inventory: arch-tool, privileged
+1794609353	n/a	Call_Inventory: privileged
+1794642577	n/a	Call_Inventory: home-write
+1794644424	n/a	calls omarchy-theme-set-icons
+1794673542	n/a	Call_Inventory: arch-tool, arch-path, privileged
+1794674229	n/a	Call_Inventory: arch-path, privileged
+1794675791	n/a	calls omarchy-pkg-add
+1794695964	n/a	Call_Inventory: arch-tool, privileged
+1794718518	n/a	Call_Inventory: arch-tool, privileged
+1794734797	n/a	Call_Inventory: privileged
+1794741886	n/a	calls omarchy-install-browser-extensions
+1794746572	n/a	runs migrations/1793650506.sh
+1794763180	n/a	Call_Inventory: home-write
+1794765111	n/a	Call_Inventory: arch-tool, privileged
+1794767451	n/a	Call_Inventory: arch-tool, privileged
+1794774234	n/a	Call_Inventory: home-write
+1794775358	n/a	Call_Inventory: user-unit
+1794778430	n/a	Call_Inventory: arch-tool, arch-path, privileged
+1794784953	n/a	Call_Inventory: arch-tool, privileged
+1794839007	n/a	calls omarchy-models-launchers
+1794844505	n/a	Call_Inventory: arch-tool, privileged
+1794855305	n/a	Call_Inventory: privileged
+1794859637	n/a	Call_Inventory: arch-tool, arch-path, privileged
+1794864665	n/a	calls omarchy-pkg-add
+1794909082	n/a	Call_Inventory: arch-tool, arch-path, privileged
+1794929085	n/a	Call_Inventory: arch-tool, privileged
+1794931275	n/a	calls omarchy-agent-launcher, omarchy-default-agent, omarchy-theme-set-icons; home paths outside the Namespaced_Paths and session configs
+1794938310	n/a	Call_Inventory: home-write
+1794988405	n/a	uses bin/omarchy-agent-skills-link; calls omarchy-agent-skills-link
+1795004054	n/a	calls omarchy-pkg-add
+1795011237	n/a	Call_Inventory: arch-tool, privileged
+1795023056	n/a	calls omarchy-pkg-add
+1795080474	n/a	Call_Inventory: home-write
+1795081497	n/a	Call_Inventory: privileged
+1795081508	n/a	Call_Inventory: arch-tool, privileged
+1795093470	n/a	calls omarchy-pkg-add
+1795093910	n/a	uses bin/omarchy-agent-skills-link; calls omarchy-agent-skills-link
+1795099916	n/a	calls omarchy-install-camera, omarchy-install-video-decode
+1795113315	n/a	calls omarchy-theme-refresh
+1795181196	n/a	uses bin/omarchy-agent-skills-link; calls omarchy-agent-skills-link
+1795191169	n/a	calls omarchy-pkg-add
+1795200237	ok	no blocking finding
+1795263097	n/a	calls omarchy-done
+1795274792	n/a	Call_Inventory: privileged
+1795277141	n/a	calls omarchy-models-launchers
+1795284903	n/a	Call_Inventory: arch-tool, privileged
+1795285870	n/a	Call_Inventory: privileged
+1795294173	n/a	uses bin/omarchy-agent-pi-defaults; calls omarchy-agent-pi-defaults
+1795318856	n/a	calls omarchy-mise-default-tools, omarchy-pkg-add; runs mise
+1795337583	n/a	calls omarchy-pkg-add
+1795348551	n/a	Call_Inventory: privileged
+1795354093	n/a	Call_Inventory: privileged
+1795354646	n/a	calls omarchy-pkg-add
+1795354955	n/a	calls omarchy-pkg-add
+1795372675	n/a	uses bin/omarchy-agent-pi-defaults; calls omarchy-agent-pi-defaults
+1795376239	n/a	home paths outside the Namespaced_Paths and session configs
+1795380483	ok	no blocking finding
+1795430592	n/a	Call_Inventory: privileged
+1795441383	n/a	Call_Inventory: privileged, home-write
+1795441583	n/a	Call_Inventory: privileged
+1795450903	n/a	Call_Inventory: privileged
+1795507470	n/a	uses install/helpers/browser-policy.sh
+1795509904	n/a	Call_Inventory: privileged
+1795538865	ok	no blocking finding
+1795551325	n/a	Call_Inventory: privileged
+1795570820	n/a	Call_Inventory: privileged
+1795600968	ok	no blocking finding
+1795602376	n/a	calls omarchy-cmd-default-browser, omarchy-default-browser-offer-chrome, omarchy-provision-next-boot
+1795604021	n/a	Call_Inventory: arch-tool
+1795613633	n/a	calls omarchy-audio-tuning, omarchy-pkg-add
+1795618765	n/a	Call_Inventory: home-write
+1795692084	n/a	calls omarchy-pkg-add
+1795692660	n/a	Call_Inventory: user-unit, home-write
+1795697268	n/a	calls omarchy-audio-tuning, omarchy-pkg-add
+1795698357	n/a	calls omarchy-pkg-add
+1795704234	n/a	Call_Inventory: user-unit, home-write
+1795705800	n/a	Call_Inventory: arch-tool, privileged
+1795709363	n/a	Call_Inventory: privileged
+1795719018	n/a	Call_Inventory: privileged
+1795725833	n/a	Call_Inventory: privileged
+1795726341	n/a	Call_Inventory: privileged
+1795743653	n/a	Call_Inventory: home-write
+1795756159	n/a	Call_Inventory: privileged
+1795770783	n/a	Call_Inventory: privileged
+1795772620	n/a	Call_Inventory: privileged
+1795775300	n/a	Call_Inventory: privileged
+1795775400	n/a	Call_Inventory: privileged
+1795775500	n/a	Call_Inventory: privileged
+1795777042	n/a	Call_Inventory: home-write
+1795778751	n/a	Call_Inventory: home-write
+1795784791	n/a	Call_Inventory: privileged
+1795784805	n/a	Call_Inventory: arch-tool, privileged
+1795785360	n/a	calls omarchy-drive-automount, omarchy-pkg-add
+1795788500	n/a	Call_Inventory: privileged
+1795788560	n/a	Call_Inventory: privileged
+1795788620	n/a	Call_Inventory: privileged
+1795789868	n/a	Call_Inventory: privileged
+1795790700	n/a	Call_Inventory: privileged
+1795791370	n/a	Call_Inventory: privileged
+1795791705	n/a	Call_Inventory: arch-tool, privileged
+1795792977	n/a	Call_Inventory: arch-tool, privileged
+1795797352	n/a	Call_Inventory: arch-tool
+1795799308	n/a	calls omarchy-pkg-add; home paths outside the Namespaced_Paths and session configs
+1795805414	n/a	Call_Inventory: arch-tool
+1795809357	n/a	Call_Inventory: privileged
+1795818722	n/a	Call_Inventory: arch-tool, privileged
+1795834060	n/a	Call_Inventory: arch-path, privileged
+1795856518	n/a	Call_Inventory: privileged
+1795860829	n/a	Call_Inventory: arch-tool
+1795870000	n/a	calls omarchy-theme-refresh
+1795870526	n/a	calls omarchy-install-chromium-system-title-bar, omarchy-provision-next-boot
+1795872650	n/a	Call_Inventory: privileged
+1795944847	n/a	Call_Inventory: privileged
+1795944906	n/a	Call_Inventory: privileged
+1795945139	n/a	Call_Inventory: privileged
+1795954705	n/a	Call_Inventory: privileged
+1795961905	n/a	Call_Inventory: home-write
+1795963011	n/a	Call_Inventory: home-write
+1795964473	n/a	calls omarchy-install-chromium-system-title-bar, omarchy-provision-next-boot
+1795967957	n/a	Call_Inventory: home-write
+1795972629	n/a	calls omarchy-theme-set-splash, omarchy-theme-set-splash-colors, omarchy-theme-set-splash-icon
+1795986613	n/a	Call_Inventory: privileged
+1796052061	n/a	Call_Inventory: privileged
+1796055708	n/a	uses install/helpers/browser-policy.sh
+1796064502	n/a	Call_Inventory: home-write
+1796067194	n/a	Call_Inventory: arch-path, privileged
+1796068910	n/a	calls omarchy-bar, omarchy-dock
+1796068911	n/a	calls omarchy-dock, omarchy-hyprland-workspace-layout-default
+1796121281	n/a	Call_Inventory: home-write
+1796123140	n/a	Call_Inventory: home-write
+1796124612	n/a	Call_Inventory: home-write
+1796126326	n/a	calls omarchy-theme-set-icons
+1796127612	n/a	Call_Inventory: privileged
+1796128215	n/a	calls omarchy-install-ai-cli, omarchy-install-ai-cli-agy
+1796159873	n/a	Call_Inventory: home-write
+1796163594	n/a	Call_Inventory: home-write
+1796165559	n/a	Call_Inventory: arch-tool, privileged
+1796190364	n/a	Call_Inventory: privileged
+1796207640	n/a	Call_Inventory: arch-path, privileged
+1796213685	n/a	calls omarchy-theme-set-icons
+1796217165	n/a	Call_Inventory: privileged
+1796221423	n/a	calls omarchy-pkg-add
+1796229600	n/a	calls omarchy-install-video-decode
+1796232342	n/a	Call_Inventory: arch-tool, privileged
+1796247972	n/a	Call_Inventory: arch-tool, privileged
+1796287624	n/a	Call_Inventory: arch-tool, privileged
+1796291500	n/a	calls omarchy-update-apple-graphics
+1796291601	n/a	Call_Inventory: arch-tool
+1796292212	n/a	Call_Inventory: privileged
+1796296710	n/a	calls omarchy-pkg-add
+1796300946	n/a	Call_Inventory: arch-tool
+1796346000	n/a	Call_Inventory: privileged
+1796372353	n/a	Call_Inventory: privileged
+1796379325	n/a	calls omarchy-pkg-add
