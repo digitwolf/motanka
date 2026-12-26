@@ -8,4 +8,4 @@
 # stable follows Upstream release tags. edge follows Upstream's default
 # branch, quattro; it stays at the stable commit until the first edge bump.
 stable	ac2690cd7be4f47e4a255f5e2e78d904d436b068	v4.5.0	9e50de71792bff128070905a48258171e5a482c540f515e96ced30a50f88ddc6
-edge	ac2690cd7be4f47e4a255f5e2e78d904d436b068	-	9e50de71792bff128070905a48258171e5a482c540f515e96ced30a50f88ddc6
+edge	9535cd2573f799a49f45fb17ed01da76dcc0f89c	-	289d72d84f4c298ecf7f069e1ebb1914288ef9cc1fd0a95fcbdcb9aca6a58b8a
